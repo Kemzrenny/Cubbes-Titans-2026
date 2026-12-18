@@ -1,0 +1,9 @@
+{
+  "name": "titans-2026",
+  "private": true,
+  "type": "module",
+  "description": "Titans of 2026 — an end-of-year gift site for the Cubbes PDE team",
+  "dependencies": {
+    "@upstash/redis": "^1.34.0"
+  }
+}
