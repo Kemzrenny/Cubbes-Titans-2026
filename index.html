@@ -394,7 +394,7 @@ dialog::backdrop{background:rgba(11,31,115,.75)}
 </style>
 <section class="quiz" id="quiz">
   <div class="wrap">
-    <div class="head"><h2>Which<br><i>Titan?</i></h2><p>Ten questions about 2026. How well do you really know your teammates?</p></div>
+    <div class="head"><h2>Which<br><i>Titan?</i></h2><p>Nine questions, one for every Titan. How well do you really know your teammates?</p></div>
     <div class="qbox" id="qbox"></div>
   </div>
 </section>
@@ -710,18 +710,17 @@ if(!calm){const cv=document.getElementById('snow'),hero=document.getElementById(
 
 /* ---------- Quiz ---------- */
 const Q=[
- ["Who sent their standup update while in transit?","tolu"],
- ["Who repaired a failed production migration overnight so lecturers could keep working?","emmanuel"],
- ["Who postponed their own exam plans to keep Cubbes Support moving?","tayo"],
- ["Who got the app back on Google Play after it was taken down?","dayo"],
- ["Who built the bulk-import flow that unblocked JUPEB onboarding at Redeemer's?","jake"],
- ["Who ran the 14-day study streak challenge for the Scholars?","oluchi"],
- ["Who rebuilt the CGPA flow on the Cubbes design system?","murewa"],
- ["Who built Google Meet and Zoom recording for lecturers?","samson"],
- ["Who reproduced the widget crash live, in the middle of a standup?","morenike"],
- ["Who led the PDE masterclass on AI tools and spec-driven development?","jake"]
+ ["You hand out a brand-new task in standup. Before you finish explaining, someone says \"Yes, I can do it\" and has already started. Who?", "tolu"],
+ ["Your PR is ready, but you skipped the documentation. Who is definitely not approving it?", "jake"],
+ ["You haven't heard from them all day. Then suddenly, every blocker is gone. Who just stepped in?", "emmanuel"],
+ ["Someone says \"That's impossible.\" Who replies \"Why not now?\" and starts building?", "tayo"],
+ ["The CPO goes on leave. Who steps in as acting CPO?", "oluchi"],
+ ["The feature works. Everyone is happy. Who is still polishing it until it's genuinely good?", "murewa"],
+ ["Something breaks long after work hours. Who's already on it, digging for the root cause?", "samson"],
+ ["Google Play takes the app down. Who gets it back up?", "dayo"],
+ ["Who kept the notes, the docs and the ideas flowing all year, and still found time to build prototypes?", "morenike"]
 ];
-const ranks=[[10,"Honorary Titan","Perfect score. You were clearly paying attention in every standup."],[8,"Titan in training","So close. A few more standups and you'll know everything."],[5,"Friendly neighbour","You know the team, but some of their heroics slipped past you. Read their profiles!"],[0,"New in town","Time to open those Titan cards and read what everyone carried this year."]];
+const ranks=[[9,"Honorary Titan","Perfect score. You know this team inside out."],[7,"Titan in training","So close. One more Christmas party and you'll know everyone."],[4,"Friendly neighbour","You know the team, but a few personalities slipped past you. Go read their letters!"],[0,"New in town","Time to open those Titan cards and meet the team properly."]];
 const qbox=document.getElementById('qbox');let qi=0,score=0,order=[];
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
 function qStart(){qi=0;score=0;order=shuffle(Q);qDraw();}
