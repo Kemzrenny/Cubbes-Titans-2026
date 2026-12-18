@@ -103,7 +103,7 @@ button{font:inherit;cursor:pointer;color:inherit}
 .cap .who{display:flex;flex-direction:column;gap:14px}
 .cap .who img{width:150px;height:150px;aspect-ratio:1;object-fit:cover;object-position:top;border-radius:50% 50% 50% 8px;border:3px solid var(--line)}
 .cap blockquote{margin:0;font-family:"Instrument Serif",serif;font-size:clamp(38px,5.6vw,72px);line-height:1}
-.cap blockquote em{color:var(--blue)}
+.cap blockquote em{color:light-dark(var(--blue),#8fb0ff)}
 .cap .lt{columns:2 300px;column-gap:40px;margin-top:36px;font-size:17px;color:var(--soft)}
 .cap .lt p{margin:0 0 14px;break-inside:avoid}
 .sig{font-family:"Instrument Serif",serif;font-style:italic;font-size:30px;color:var(--ink)}
@@ -220,6 +220,7 @@ dialog::backdrop{background:rgba(11,31,115,.75)}
 .chips span{border:2px solid #0b1f73;border-radius:999px;padding:5px 12px;font:500 12px "DM Mono",monospace;background:#fff}
 .lt2{background:var(--lemon);border:2px solid #0b1f73;border-radius:16px;padding:22px 24px;line-height:1.7;transform:rotate(.4deg)}
 .lt2 p{margin:0 0 12px}
+dialog .sig,.lt2 .sig{color:#0b1f73}
 .x{position:absolute;top:14px;right:14px;z-index:3;width:46px;height:46px;border-radius:50%;border:2px solid #0b1f73;background:#fff;font-size:22px;color:#0b1f73}
 .sharebtn{margin-top:16px;width:100%;justify-content:center}
 @media(max-width:760px){.sharebtn{grid-column:1/-1;margin-top:0}}
@@ -307,7 +308,7 @@ dialog::backdrop{background:rgba(11,31,115,.75)}
 .ships h2{font-size:clamp(56px,9vw,128px)}
 .ships .head p{max-width:36ch;margin:12px 0 0;color:var(--soft)}
 .ships .count{text-align:right}
-.ships .count b{display:block;font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(70px,10vw,140px);line-height:.85;color:var(--blue)}
+.ships .count b{display:block;font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(70px,10vw,140px);line-height:.85;color:light-dark(var(--blue),#8fb0ff)}
 .ships .count span{color:var(--soft)}
 .fame{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:26px 22px;align-items:start}
 .fc{position:relative;border:2px solid #0b1f73;border-radius:16px;padding:18px 18px 20px;color:#0b1f73;box-shadow:4px 4px 0 #0b1f73;transform:rotate(var(--r));transition:transform .2s}
